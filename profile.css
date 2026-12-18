@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Profile Card</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, pink, violet);
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px gray;
+        }
+
+        h1 {
+            color: purple;
+        }
+
+        p {
+            color: #555;
+        }
+
+        button {
+            background: deeppink;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Gowshika</h1>
+        <p>Dream Big... Achieve More!</p>
+        <button>Follow Me</button>
+    </div>
+
+</body>
+</html>
